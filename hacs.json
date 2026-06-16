@@ -1,4 +1,6 @@
 {
   "name": "Mitsubishi Electric IR AC remote",
-  "homeassistant": "2025.1.0"
+  "hide_default_branch": false,
+  "homeassistant": "2025.1.0",
+  "hacs": "2.0.5"
 }
