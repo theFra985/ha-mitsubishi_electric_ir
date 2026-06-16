@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "entity_id": "IR send entity",
+          "name": "Name"
+        },
+        "data_description": {
+          "entity_id": "Text entity exposed by the IR blaster that accepts a base64 IR code to transmit."
+        },
+        "description": "Wrap a Tuya/MOES IR text entity so it can drive a Mitsubishi Electric split AC."
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "ac": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "[%key:common::state::auto%]",
+              "level_1": "Level 1",
+              "level_2": "Level 2",
+              "level_3": "Level 3",
+              "level_4": "Level 4"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "swing": "Swing",
+              "tilt_1": "Tilt 1",
+              "tilt_2": "Tilt 2",
+              "tilt_3": "Tilt 3",
+              "tilt_4": "Tilt 4"
+            }
+          }
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "entity_id": "[%key:component::mitsubishi_electric_ir::config::step::user::data::entity_id%]"
+        },
+        "data_description": {
+          "entity_id": "[%key:component::mitsubishi_electric_ir::config::step::user::data_description::entity_id%]"
+        }
+      }
+    }
+  }
+}

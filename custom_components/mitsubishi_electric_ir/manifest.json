@@ -1,0 +1,12 @@
+{
+  "domain": "mitsubishi_electric_ir",
+  "name": "Mitsubishi Electric IR AC remote",
+  "codeowners": ["@thefra985"],
+  "config_flow": true,
+  "dependencies": ["text"],
+  "documentation": "https://git.fastersetup.it/personal/ha-mitsubishi_electric_ir",
+  "integration_type": "helper",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://git.fastersetup.it/personal/ha-mitsubishi_electric_ir/issues",
+  "version": "0.1.0"
+}
