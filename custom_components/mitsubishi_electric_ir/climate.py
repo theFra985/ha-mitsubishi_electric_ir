@@ -35,6 +35,7 @@ FAN_MODE_LEVEL_2 = "level_2"
 FAN_MODE_LEVEL_3 = "level_3"
 FAN_MODE_LEVEL_4 = "level_4"
 
+SWING_MODE_OPEN = "open"
 SWING_MODE_TILT_1 = "tilt_1"
 SWING_MODE_TILT_2 = "tilt_2"
 SWING_MODE_TILT_3 = "tilt_3"
@@ -50,6 +51,7 @@ FAN_MODE_TO_VALUE: dict[str, FanValue] = {
 }
 
 SWING_MODE_TO_VALUE: dict[str, VaneValue] = {
+    SWING_MODE_OPEN: "open",
     SWING_MODE_TILT_1: 1,
     SWING_MODE_TILT_2: 2,
     SWING_MODE_TILT_3: 3,
@@ -100,6 +102,7 @@ class MitsubishiElectricIRClimate(ClimateEntity, RestoreEntity):
         FAN_MODE_LEVEL_4,
     ]
     _attr_swing_modes = [
+        SWING_MODE_OPEN,
         SWING_MODE_TILT_1,
         SWING_MODE_TILT_2,
         SWING_MODE_TILT_3,

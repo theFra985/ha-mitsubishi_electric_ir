@@ -8,5 +8,5 @@
   "integration_type": "helper",
   "iot_class": "assumed_state",
   "issue_tracker": "https://git.fastersetup.it/personal/ha-mitsubishi_electric_ir/issues",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

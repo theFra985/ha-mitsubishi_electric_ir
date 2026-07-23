@@ -28,6 +28,7 @@
                     },
                     "swing_mode": {
                         "state": {
+                            "open": "Open",
                             "swing": "Swing",
                             "tilt_1": "Tilt 1",
                             "tilt_2": "Tilt 2",

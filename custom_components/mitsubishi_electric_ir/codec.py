@@ -13,7 +13,7 @@ Frame = [hdr] + 144 bits (LSB-first) + trailing mark, GAP, then sent again.
   [7]    temperature        value = degreesC - 16 (e.g. 23 -> 0x07)
   [8]    0x36               constant (horizontal-vane/fixed)
   [9]    fan + vane         bit6=1 fixed, bits[5:3]=vane, bits[2:0]=fan
-                              vane: 1..4 = tilt pos, 7 = swing
+                              vane: 0 = open, 1..4 = tilt pos, 7 = swing
                               fan : 0 = auto, 1..4 = speed
   [10:17] 00                timer/clock/flags (zero)
   [17]   checksum           sum(bytes[0:17]) & 0xFF
@@ -30,10 +30,10 @@ ONE_SPACE = 1300
 ZERO_SPACE = 420
 GAP = 17100
 
-VaneValue = Literal[1, 2, 3, 4, "swing"]
+VaneValue = Literal["open", 1, 2, 3, 4, "swing"]
 FanValue = Literal["auto", 1, 2, 3, 4]
 
-_VANE_BITS: dict[VaneValue, int] = {1: 1, 2: 2, 3: 3, 4: 4, "swing": 7}
+_VANE_BITS: dict[VaneValue, int] = {"open": 0, 1: 1, 2: 2, 3: 3, 4: 4, "swing": 7}
 _FAN_BITS: dict[FanValue, int] = {"auto": 0, 1: 1, 2: 2, 3: 3, 4: 4}
 
 
